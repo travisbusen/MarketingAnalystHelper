@@ -1,0 +1,12 @@
+name: MarketingAnalystHelper
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    - langchain>=0.1.0
+    - langchain-openai>=0.0.2
+    - langgraph>=0.0.20
+    - pydantic
+    - pytest
+    - httpx
+    - python-dotenv
